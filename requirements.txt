@@ -1,0 +1,9 @@
+pandas
+numpy
+pyarrow
+scikit-learn
+umap-learn
+matplotlib
+seaborn
+geopandas
+plotly
